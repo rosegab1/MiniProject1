@@ -2,4 +2,4 @@
 credentials.txt
 virtualenv/
 __pycache__/
-*.pyc
+*.pyctemp_notes.txt

@@ -1,2 +1,6 @@
 *.log
 credentials.txt
+virtualenv/
+config.json
+__pycache__/
+*.pyc
